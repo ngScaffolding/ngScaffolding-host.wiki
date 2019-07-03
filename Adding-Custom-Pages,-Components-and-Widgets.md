@@ -10,7 +10,7 @@ Starting in a command prompt, change directory to your host application files.
 
 2. Create your new component
 
-`ng g component components/MyCustomComponent -m myCutsomModule.ts`
+`ng g component components/MyCustomComponent -m myCustomModule.ts`
 
 The `-m` parameter tells the Angular CLI where your custom module is to allow it to update.
 
